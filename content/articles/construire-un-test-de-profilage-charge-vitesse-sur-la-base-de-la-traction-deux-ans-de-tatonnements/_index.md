@@ -17,7 +17,7 @@ hero:
   image:
     darken: true
     background_image: true
-    src: /images/uploads/img_0200.jpeg
+    src: /images/uploads/climber-recording-video-by-nathan-c.jpg
   text: Génèse d'un test
 blocks:
   - type: figure
