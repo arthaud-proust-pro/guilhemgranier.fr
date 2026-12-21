@@ -13,9 +13,9 @@ hero:
     blank: false
   cta_second:
     blank: false
-  align: start
+  align: end
   image:
-    darken: true
+    darken: false
     background_image: true
     src: /images/uploads/img_0200.jpeg
   text: Génèse d'un test
