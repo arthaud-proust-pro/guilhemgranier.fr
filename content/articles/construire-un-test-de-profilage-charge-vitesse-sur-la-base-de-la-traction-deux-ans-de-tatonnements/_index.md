@@ -149,6 +149,14 @@ blocks:
     offset: center
     title: "Premier protocole : quand le contrepoids s’envole"
     type: paragraph
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/capture-d-e-cran-2026-12-21-a-18.02.42.png
+    grid: small
+    offset: center
+    background: false
   - type: paragraph
     grid: small
     offset: center
