@@ -18,6 +18,14 @@ hero:
     darken: true
     background_image: false
 blocks:
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.40.27.png
+    grid: large
+    offset: center
+    background: false
   - notes:
       - text: Voir mon article « Mon approche de l’entraînement » sur ce site.
       - text: "Velocity Based Training : l’entraînement piloté par la vitesse
