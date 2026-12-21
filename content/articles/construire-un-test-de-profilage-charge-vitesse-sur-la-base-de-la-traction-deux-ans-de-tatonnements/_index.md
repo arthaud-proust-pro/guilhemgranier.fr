@@ -23,7 +23,7 @@ blocks:
       linear: false
       screenshot: false
       src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.40.27.png
-    grid: medium
+    grid: small
     offset: center
     background: false
   - notes:
@@ -81,7 +81,7 @@ blocks:
       screenshot: false
       src: /images/uploads/img_0415.jpeg
       legend: Morin et Samozino (revue RS France Sport, décembre 2021)
-    grid: medium
+    grid: small
     offset: center
     background: false
   - notes:
@@ -306,4 +306,12 @@ blocks:
 
 
       Un grand merci aux grimpeurs de la Team 33 et de l’équipe régionale, qui ont joué les cobayes pour des protocoles souvent infructueux, toujours chronophages et rarement amusants.
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.42.30.png
+    grid: medium
+    offset: center
+    background: false
 ---
