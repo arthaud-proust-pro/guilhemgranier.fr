@@ -23,7 +23,7 @@ blocks:
       linear: false
       screenshot: false
       src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.40.27.png
-    grid: large
+    grid: medium
     offset: center
     background: false
   - notes:
