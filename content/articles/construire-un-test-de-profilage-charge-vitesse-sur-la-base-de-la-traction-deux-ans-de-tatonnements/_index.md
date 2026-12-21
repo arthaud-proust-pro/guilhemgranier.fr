@@ -1,6 +1,6 @@
 ---
 isPage: true
-draft: true
+draft: false
 title: "Construire un test de profilage charge-vitesse sur la base de la
   traction : deux ans de tâtonnements"
 description: "Cet article raconte deux années passées à essayer de construire un
