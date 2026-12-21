@@ -112,6 +112,14 @@ blocks:
     offset: center
     title: Ce que les chercheurs avaient déjà compris
     type: paragraph
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.42.30.png
+    grid: small
+    offset: center
+    background: false
   - notes:
       - text: "Une répétition maximale : la charge totale la plus lourde avec laquelle
           le grimpeur peut réaliser une traction."
@@ -307,12 +315,4 @@ blocks:
 
 
       Un grand merci aux grimpeurs de la Team 33 et de l’équipe régionale, qui ont joué les cobayes pour des protocoles souvent infructueux, toujours chronophages et rarement amusants.
-  - type: figure
-    figure:
-      linear: false
-      screenshot: false
-      src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.42.30.png
-    grid: medium
-    offset: center
-    background: false
 ---
