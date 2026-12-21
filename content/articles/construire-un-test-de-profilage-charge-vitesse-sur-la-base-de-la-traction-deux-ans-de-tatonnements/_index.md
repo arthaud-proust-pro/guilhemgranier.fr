@@ -7,7 +7,7 @@ description: "Cet article raconte deux années passées à essayer de construire
   test que je pensais simple : établir le profil charge-vitesse d’un grimpeur
   sur la traction. Ce travail est devenu mon mémoire de Master 2 EOPS."
 image:
-  src: /images/uploads/personne-sur-machine-d-exercice.jpg
+  src: /images/uploads/traction-couverture.jpg
 hero:
   cta:
     blank: false
