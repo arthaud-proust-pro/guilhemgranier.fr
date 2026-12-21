@@ -149,14 +149,6 @@ blocks:
     offset: center
     title: "Premier protocole : quand le contrepoids s’envole"
     type: paragraph
-  - type: figure
-    figure:
-      linear: false
-      screenshot: false
-      src: /images/uploads/capture-d-e-cran-2026-12-21-a-18.02.42.png
-    grid: small
-    offset: center
-    background: false
   - type: paragraph
     grid: small
     offset: center
@@ -180,7 +172,7 @@ blocks:
     figure:
       linear: false
       screenshot: false
-      src: /images/uploads/img_6123.jpeg
+      src: /images/uploads/capture-d-e-cran-2026-12-21-a-18.02.42.png
     grid: small
     offset: center
     background: false
@@ -203,6 +195,14 @@ blocks:
 
 
       En désespoir de cause, j’ai écrit au Dr Balsalobre. Il m’a orienté vers une méthode plus ancienne et plus simple : renseigner la distance de tirage et la charge, puis marquer à la main, sur la vidéo, le début et la fin de chaque traction. Les premiers essais ont été très positifs. Restait à régler la question qui me poursuivait depuis le début : quelles charges choisir ?
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/img_6123.jpeg
+    grid: small
+    offset: center
+    background: false
   - type: paragraph
     grid: small
     offset: center
