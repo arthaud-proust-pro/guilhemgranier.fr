@@ -176,6 +176,14 @@ blocks:
 
 
       Le résultat était prévisible. Pour quatre grimpeurs sur cinq, l’application perdait la tête en route, ou donnait des valeurs incohérentes. Mais pour le cinquième, le profil était valide (R² de 0,975) et les vitesses quasi identiques à celles du Vitruve. Ce n’était presque rien, et pourtant c’était la première fois que la vidéo me donnait un signal encourageant.
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/img_6123.jpeg
+    grid: small
+    offset: center
+    background: false
   - type: paragraph
     grid: small
     offset: center
