@@ -23,7 +23,7 @@ blocks:
       linear: false
       screenshot: false
       src: /images/uploads/capture-d-e-cran-2026-12-21-a-17.40.27.png
-    grid: small
+    grid: large
     offset: center
     background: false
   - notes:
@@ -75,6 +75,14 @@ blocks:
     offset: center
     title: Premiers essais, premières déconvenues
     type: paragraph
+  - type: figure
+    figure:
+      linear: false
+      screenshot: false
+      src: /images/uploads/img_0415.jpeg
+    grid: large
+    offset: center
+    background: false
   - notes:
       - text: Le coefficient de détermination indique à quel point les points mesurés
           s’alignent sur la droite. Plus il est proche de 1, plus le profil est
