@@ -15,7 +15,7 @@ hero:
     blank: false
   align: end
   image:
-    darken: false
+    darken: true
     background_image: true
     src: /images/uploads/img_0200.jpeg
   text: Génèse d'un test
