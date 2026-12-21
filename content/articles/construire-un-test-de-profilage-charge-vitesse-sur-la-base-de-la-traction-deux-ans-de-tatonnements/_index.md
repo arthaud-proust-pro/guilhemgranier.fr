@@ -80,6 +80,7 @@ blocks:
       linear: false
       screenshot: false
       src: /images/uploads/img_0415.jpeg
+      legend: Morin et Samozino (revue RS France Sport, décembre 2021)
     grid: large
     offset: center
     background: false
