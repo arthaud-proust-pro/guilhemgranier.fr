@@ -17,6 +17,7 @@ hero:
   image:
     darken: true
     background_image: false
+    src: /images/uploads/img_0200.jpeg
 blocks:
   - type: figure
     figure:
