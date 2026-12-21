@@ -13,11 +13,12 @@ hero:
     blank: false
   cta_second:
     blank: false
-  align: end
+  align: start
   image:
     darken: true
     background_image: true
     src: /images/uploads/img_0200.jpeg
+  text: Génèse d'un test
 blocks:
   - type: figure
     figure:
